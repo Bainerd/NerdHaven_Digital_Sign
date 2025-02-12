@@ -1,0 +1,11 @@
+Make sure python and pygame are installed:
+
+https://www.python.org/downloads/
+
+https://www.pygame.org/wiki/GettingStarted
+
+Then run the Main.py from the code folder
+
+Source of much of this code is from:
+
+https://github.com/Spyder-0/Space-Invaders-with-Python
